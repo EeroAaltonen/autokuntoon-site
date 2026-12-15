@@ -70,6 +70,8 @@ FAQ = [
      "Ei tarvitse. Riittää, että auto on auki tai avaimet sovitussa paikassa ja sähköpistoke on käytettävissä."),
     ("Voinko perua varauksen?",
      "Kyllä. Peruutus on maksuton viimeistään 48 tuntia ennen sovittua aikaa. Myöhemmin perutuista tai unohtuneista varauksista veloitamme 20 €."),
+    ("Onko Autokuntoon.fi:llä Facebook-sivua?",
+     "Ei ole. Autokuntoon.fi on Turussa toimiva auton sisäpesupalvelu (Y-tunnus 3525496-7), ja meidät tavoittaa WhatsAppilla, sähköpostilla, Instagramissa ja TikTokissa. Facebookissa olevat samannimiset sivut ja julkaisut eivät liity tähän yritykseen."),
 ]
 
 REVIEWS = [
@@ -95,9 +97,11 @@ def business_schema():
         "currenciesAccepted": "EUR",
         "paymentAccepted": "Tilisiirto, käteinen, MobilePay",
         "taxID": "3525496-7",
+        "identifier": {"@type": "PropertyValue", "propertyID": "Y-tunnus", "value": "3525496-7"},
+        "disambiguatingDescription": "Turussa toimiva mobiili auton sisäpesupalvelu, Y-tunnus 3525496-7. Yrityksellä ei ole Facebook-sivua, eikä se liity muihin samannimisiin yrityksiin.",
         "address": {"@type": "PostalAddress", "addressLocality": "Turku", "addressCountry": "FI"},
         "areaServed": [{"@type": "City", "name": n} for n in ["Turku", "Kaarina", "Raisio", "Naantali", "Lieto", "Rusko", "Masku", "Paimio"]],
-        "sameAs": [IG, TT],
+        "sameAs": [IG, TT, "https://tietopalvelu.ytj.fi/yritys/3525496-7"],
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "Auton sisäpesupalvelut",
